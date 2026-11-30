@@ -14,6 +14,7 @@ not the limit on correctness.
 - `amos/`: AMOS frontend, current corpus and reusable highlighting packages.
 - `syntax/`: `lang198x-syntax`, the shared lossless tree every front end builds on.
 - `z80-asm/`: `lang198x-z80-asm`, the Z80 assembler family: one parser, a profile per dialect, starting with PasmoNext 0.1.3.
+- `ca65/`: `lang198x-ca65`, the ca65 assembler family: one parser for the cc65 suite's macro assembler, with its CPU modes as an axis of one profile, starting with ca65 V2.19.
 
 Keep implementation files small; AMOS uses one supported instruction per Rust
 module. Each language owns its grammar, AST and meaning; front ends share only
