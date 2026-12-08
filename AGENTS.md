@@ -2,7 +2,7 @@
 
 Read [PRINCIPLES.md](PRINCIPLES.md) first; MANIFESTO.md explains why and
 PRACTICE.md explains the shared method. The
-[umbrella ownership decision](https://github.com/stevehill1981/198x/blob/dd9bdfa0cf272fb87763c15afa45f6b35e0978e2/decisions/lang198x-language-tools.md)
+[umbrella ownership decision](https://github.com/stevehill1981/198x/blob/main/decisions/lang198x-language-tools.md)
 binds sibling boundaries.
 
 Lang198x owns language frontends, source analysis, release/extension profiles
