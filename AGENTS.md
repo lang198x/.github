@@ -39,5 +39,5 @@ media locators or emulator snapshots. Published crate names carry `lang198x-`.
 
 Format codecs remain with Format198x, media builds with Build198x, and canonical
 assembly semantics with Asm198x. Review existing analysis for migration before
-duplicating it; preserve callers and reference tests. Forge consumes language
-services and remains deferred under its own decision.
+duplicating it; preserve callers and reference tests. Studio198x consumes
+language services and remains deferred under its own decision.
