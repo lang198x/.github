@@ -2,7 +2,7 @@
 
 Read [PRINCIPLES.md](PRINCIPLES.md) first; MANIFESTO.md explains why and
 PRACTICE.md explains the shared method. The
-umbrella's decision *Lang198x owns language analysis and language services* (private; not part of this repository)
+198x family's decision *Lang198x owns language analysis and language services* (private; not part of this repository)
 binds sibling boundaries.
 
 Lang198x owns language frontends, source analysis, release/extension profiles
@@ -24,7 +24,7 @@ Dialects that share a parser form a family with one repository.
 
 Child folders are independent Git repos. Commit in the owning repo. Org-container
 AGENTS.md points here; CLAUDE.md points to AGENTS.md. Cross-project decisions
-belong in the umbrella, project-only choices in the flagship's decisions folder.
+belong in the 198x family's private coordination repository, project-only choices in the flagship's decisions folder.
 
 AMOS comes first, with versions and extensions explicit; Blitz follows. The first kit
 implements only the documented opening-program surface. No universal grammar,
