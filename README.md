@@ -5,5 +5,5 @@ documents and canonical org-container agent context. The [hub](https://github.co
 The first [AMOS kit](https://github.com/lang198x/amos) provides a bounded
 parser/checker and reusable highlighting.
 
-The [ownership decision](https://github.com/stevehill1981/198x/blob/dd9bdfa0cf272fb87763c15afa45f6b35e0978e2/decisions/lang198x-language-tools.md)
+The ownership decision (the umbrella's decision *Lang198x owns language analysis and language services*, private)
 defines the boundary with the other 198x siblings.
