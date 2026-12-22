@@ -28,7 +28,8 @@ belong in the 198x family's private coordination repository, project-only choice
 
 AMOS comes first, with versions and extensions explicit; Blitz follows. The first kit
 implements only the documented opening-program surface. No universal grammar,
-interpreter, compiler or migration is commissioned. Agree a bounded design
+interpreter or compiler is commissioned. Assembly front ends are moving here
+from Asm198x, one dialect at a time. Agree a bounded design
 before adding new parser behaviour;
 ask before dependencies or breaking APIs.
 
