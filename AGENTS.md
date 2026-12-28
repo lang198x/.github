@@ -15,6 +15,7 @@ not the limit on correctness.
 - `syntax/`: `lang198x-syntax`, the shared lossless tree every front end builds on.
 - `z80-asm/`: `lang198x-z80-asm`, the Z80 assembler family: one parser, a profile per dialect, starting with PasmoNext 0.1.3.
 - `ca65/`: `lang198x-ca65`, the ca65 assembler family: one parser for the cc65 suite's macro assembler, with its CPU modes as an axis of one profile, starting with ca65 V2.19.
+- `blitz/`: `lang198x-blitz`, the Blitz Basic family: one parser, a profile per dialect, starting with AmiBlitz 3.15.0.
 
 Keep implementation files small; AMOS uses one supported instruction per Rust
 module. Each language owns its grammar, AST and meaning; front ends share only
@@ -26,8 +27,8 @@ Child folders are independent Git repos. Commit in the owning repo. Org-containe
 AGENTS.md points here; CLAUDE.md points to AGENTS.md. Cross-project decisions
 belong in the 198x family's private coordination repository, project-only choices in the flagship's decisions folder.
 
-AMOS comes first, with versions and extensions explicit; Blitz follows. The first kit
-implements only the documented opening-program surface. No universal grammar,
+AMOS comes first, with versions and extensions explicit; Blitz has started, under its
+[design](https://github.com/lang198x/lang198x/blob/main/docs/plans/blitz-front-end.md). No universal grammar,
 interpreter or compiler is commissioned. Assembly front ends are moving here
 from Asm198x, one dialect at a time. Agree a bounded design
 before adding new parser behaviour;
