@@ -1,8 +1,9 @@
 # Lang198x
 
 Language tools for understanding and working with vintage programming languages.
-We are starting with AMOS: its source syntax, releases and extensions. Blitz
-follows, with other languages considered through the same evidence-led process.
+We started with AMOS: its source syntax, releases and extensions.
+[Blitz](https://github.com/lang198x/blitz) has begun, with AmiBlitz 3 first. Other
+languages are considered through the same evidence-led process.
 
 The scope includes parsers, analysis, diagnostics and language services, including
 LSP tools for editors. Interpreters and compilers are possible later capabilities.
