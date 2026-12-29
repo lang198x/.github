@@ -2,16 +2,18 @@
 
 Language tools for understanding and working with vintage programming languages.
 We started with AMOS: its source syntax, releases and extensions.
-[Blitz](https://github.com/lang198x/blitz) has begun, with AmiBlitz 3 first. Other
-languages are considered through the same evidence-led process.
+[Blitz](https://github.com/lang198x/blitz) followed, with AmiBlitz 3 and Blitz Basic 2.10,
+and [ACME](https://github.com/lang198x/acme), a 6502 assembler, has begun. Other languages
+are considered through the same evidence-led process.
 
 The scope includes parsers, analysis, diagnostics and language services, including
 LSP tools for editors. Interpreters and compilers are possible later capabilities.
 
 **The first [AMOS language kit](https://github.com/lang198x/amos) is available.**
 It provides a small Rust parser/checker and reusable TextMate highlighting for
-Shiki and VS Code. Coverage is deliberately bounded and explicit; native-file
-output, LSP and compilation remain future work. The
+Shiki and VS Code. Coverage is deliberately bounded and explicit. The
+[language server](https://github.com/lang198x/lsp) uses it in editors; compilation remains
+future work. The
 [hub](https://github.com/lang198x/lang198x) holds cross-language research and
 coordination. Each language family has its own repository and AST, built on
 a [shared lossless syntax tree](https://github.com/lang198x/syntax).
